@@ -1,0 +1,18 @@
+# secrets - never upload
+.env
+.streamlit/secrets.toml
+
+# local environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# not part of the app
+exports/
+data/forecasts_mock.csv
+
+# working notes and design drafts - kept local
+PLAN.md
+app_prototype.py
+claude_design_prototype/

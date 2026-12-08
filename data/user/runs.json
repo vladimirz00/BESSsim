@@ -1,0 +1,132 @@
+[
+ {
+  "id": 6,
+  "name": "test all november",
+  "saved_at": "08.12.2026 00:33",
+  "from": "2026-11-01",
+  "to": "2026-11-30",
+  "params": {
+   "power": 2.0,
+   "capacity": 4.0,
+   "efficiency": 90.0,
+   "soc_min": 0.4,
+   "soc_max": 3.6,
+   "soc_start": 0.4,
+   "degradation": 15.0
+  },
+  "models": [
+   "LP",
+   "Greedy"
+  ],
+  "use_forecast": true,
+  "cutoff": "11:00",
+  "nets": {
+   "LP": 14091.385245265772,
+   "Greedy": 12460.066543301542
+  }
+ },
+ {
+  "id": 7,
+  "name": "test all october",
+  "saved_at": "08.12.2026 00:33",
+  "from": "2026-10-01",
+  "to": "2026-10-31",
+  "params": {
+   "power": 2.0,
+   "capacity": 4.0,
+   "efficiency": 90.0,
+   "soc_min": 0.4,
+   "soc_max": 3.6,
+   "soc_start": 0.4,
+   "degradation": 15.0
+  },
+  "models": [
+   "LP",
+   "Greedy"
+  ],
+  "use_forecast": true,
+  "cutoff": "11:00",
+  "nets": {
+   "LP": 19909.08559223365,
+   "Greedy": 17910.211251767614
+  }
+ },
+ {
+  "id": 8,
+  "name": "Run with forecasts",
+  "saved_at": "08.12.2026 00:45",
+  "from": "2026-12-05",
+  "to": "2026-12-08",
+  "params": {
+   "power": 2.0,
+   "capacity": 4.0,
+   "efficiency": 90.0,
+   "soc_min": 0.4,
+   "soc_max": 3.6,
+   "soc_start": 0.4,
+   "degradation": 15.0
+  },
+  "models": [
+   "LP",
+   "Greedy"
+  ],
+  "use_forecast": true,
+  "cutoff": "11:00",
+  "nets": {
+   "LP": 2974.673386787361,
+   "Greedy": 2669.7256095920925
+  }
+ },
+ {
+  "id": 9,
+  "name": "Backtest 09.12.2026",
+  "saved_at": "08.12.2026 20:43",
+  "from": "2026-12-09",
+  "to": "2026-12-09",
+  "params": {
+   "power": 1.0,
+   "capacity": 2.0,
+   "efficiency": 90.0,
+   "dod": 80.0,
+   "degradation": 15.0,
+   "soc_min": 0.2,
+   "soc_max": 1.8,
+   "soc_start": 0.2
+  },
+  "models": [
+   "LP"
+  ],
+  "use_forecast": true,
+  "cutoff": "10:00",
+  "nets": {
+   "LP": 592.7369833249829
+  }
+ },
+ {
+  "id": 10,
+  "name": "Run 10",
+  "saved_at": "08.12.2026 21:27",
+  "from": "2026-12-09",
+  "to": "2026-12-09",
+  "params": {
+   "power": 1.0,
+   "capacity": 2.0,
+   "efficiency": 90.0,
+   "dod": 80.0,
+   "degradation": 15.0,
+   "soc_min": 0.2,
+   "soc_max": 1.8,
+   "soc_start": 0.2
+  },
+  "models": [
+   "LP",
+   "Greedy"
+  ],
+  "use_forecast": true,
+  "cutoff": "10:00",
+  "nets": {
+   "LP": 592.7369833249829,
+   "Greedy": 536.4482892110864
+  }
+ }
+]

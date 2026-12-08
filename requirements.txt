@@ -1,0 +1,9 @@
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+plotly==7.2.0
+PuLP==4.3.1
+entsoe-py==1.0.0
+python-dotenv==1.2.4
+openpyxl==3.1.5
+matplotlib==3.11.2
