@@ -22,7 +22,7 @@ from bess_forecast import (FORECAST_PATH, FORECAST_SOURCE, fetch_for_backtest_da
 from bess_models import simulate_day_greedy_heuristic, simulate_day_linear_programming_optimization
 from bess_results import day_numbers, efficiencies, period_numbers, value_schedule
 
-st.set_page_config(page_title="BESS Simulator", page_icon="🔋", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="BESSsim", layout="wide", initial_sidebar_state="collapsed")
 
 # ===================================================================== constants
 BLUE = "#005FB8"  # UI accent (buttons, sliders)
