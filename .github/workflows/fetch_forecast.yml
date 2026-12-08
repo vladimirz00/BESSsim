@@ -1,0 +1,35 @@
+# Once an hour: fetch the latest Electricity Maps BG price forecast and add it to data/forecasts_bg.csv.
+# The dashboard on Streamlit Community Cloud picks up the new file from the repo.
+name: Fetch forecast
+
+on:
+  schedule:
+    - cron: "25 * * * *"   # every hour at :25 UTC (Electricity Maps updates around :05)
+  workflow_dispatch:         # "Run workflow" button for a manual run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-forecast
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas==3.1.2 python-dotenv==1.2.4
+      - name: Fetch the latest forecast
+        env:
+          ELECTRICITYMAPS_API_KEY: ${{ secrets.ELECTRICITYMAPS_API_KEY }}
+        run: python bess_forecast_em.py
+      - name: Commit if there is a new forecast
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/forecasts_bg.csv
+          git diff --cached --quiet || (git commit -m "Forecast update" && git push)
